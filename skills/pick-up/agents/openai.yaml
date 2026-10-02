@@ -1,0 +1,3 @@
+interface:
+  display_name: "Pick Up a Ticket"
+  short_description: "Claim a ticket and prepare to work on it"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "FLAC to MP3"
+  short_description: "Convert FLAC music for car stereo playback"

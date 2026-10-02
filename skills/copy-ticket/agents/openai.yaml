@@ -1,0 +1,3 @@
+interface:
+  display_name: "Copy Ticket"
+  short_description: "Save a tracker ticket in the local work folder"

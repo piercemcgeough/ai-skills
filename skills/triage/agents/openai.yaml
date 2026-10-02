@@ -1,0 +1,3 @@
+interface:
+  display_name: "Triage a Ticket"
+  short_description: "Route a ticket to the right next step"
